@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npx --yes skills add https://github.com/microsoft/playwright-cli --skill playwright-cli)",
+      "PowerShell(npx --yes skills add https://github.com/currents-dev/playwright-best-practices-skill --skill playwright-best-practices)",
+      "PowerShell(npm i -g \"@playwright/cli@latest\")",
+      "PowerShell(playwright --version)",
+      "PowerShell(npm ls -g --depth=0)",
+      "PowerShell(playwright-cli --version)",
+      "PowerShell(Get-ChildItem \"c:\\\\Users\\\\bgi343\\\\Desktop\\\\automation\\\\blu2green\\\\.agents\" -Recurse -Depth 2 -Force | Select-Object Mode, Name, @{n='Rel';e={$_.FullName.Replace\\(\"c:\\\\Users\\\\bgi343\\\\Desktop\\\\automation\\\\blu2green\\\\\",\"\"\\)}}, @{n='Target';e={$_.Target}} | Format-Table -AutoSize)",
+      "PowerShell(Get-ChildItem \"c:\\\\Users\\\\bgi343\\\\Desktop\\\\automation\\\\blu2green\\\\.claude\" -Recurse -Depth 2 -Force | Select-Object Mode, Name, @{n='Rel';e={$_.FullName.Replace\\(\"c:\\\\Users\\\\bgi343\\\\Desktop\\\\automation\\\\blu2green\\\\\",\"\"\\)}}, @{n='Target';e={$_.Target}} | Format-Table -AutoSize -Wrap)",
+      "Bash(echo \"---exit:$?\")",
+      "Bash(playwright-cli --version)",
+      "Bash(echo \"version exit: $?\")",
+      "PowerShell(npx playwright --version)",
+      "PowerShell(npx playwright init-agents --help)",
+      "PowerShell(npx playwright init-agents --loop=claude)",
+      "Bash(playwright-cli open *)",
+      "Bash(playwright-cli snapshot *)",
+      "Bash(playwright-cli eval *)",
+      "Bash(playwright-cli click *)",
+      "Bash(playwright-cli find *)",
+      "Bash(playwright-cli goto *)",
+      "Bash(playwright-cli fill *)",
+      "Bash(playwright-cli type *)",
+      "PowerShell($dest=\"c:\\\\Users\\\\bgi343\\\\Desktop\\\\automation\\\\blu2green\\\\tests\\\\fixtures\"; if\\(-not \\(Test-Path $dest\\)\\){New-Item -ItemType Directory -Path $dest -Force | Out-Null}; Copy-Item \"C:\\\\Users\\\\bgi343\\\\Pictures\\\\Screenshots\\\\Screenshot 2026-07-16 132833.png\" \"$dest\\\\division-image.png\" -Force; Get-ChildItem $dest | Select-Object Name, @{n='KB';e={[math]::Round\\($_.Length/1KB\\)}})",
+      "Bash(playwright-cli upload *)",
+      "Bash(grep -nA100 -iE \"dialog|jdrive|drive\")",
+      "Bash(grep -nA60 \"dialog \\\\[active\\\\]\")",
+      "Bash(grep -nA8 \"dialog \\\\[active\\\\]\")",
+      "Bash(grep -nA25 \"dialog \\\\[active\\\\]\")",
+      "Bash(grep -nB2 -A2 \"Clear\")",
+      "Bash(grep -nB6 -A10 'Success!')",
+      "Bash(grep -nA12 'cell \"AUTO-explore-01\"')",
+      "Bash(grep -inB4 -A6 'Success!\\\\|confirm\\\\|dialog \\\\[')",
+      "Bash(playwright-cli close *)",
+      "PowerShell(npx playwright test company-information.spec.ts --project=chromium --reporter=list)",
+      "PowerShell(npx playwright test company-information.spec.ts --project=chromium --reporter=list --repeat-each=2)",
+      "Bash(ls -la \"C:/Users/bgi343/.claude/projects/c--Users-bgi343-Desktop-automation-blu2green/memory/\" 2>&1 | head -20)",
+      "Read(//c/Users/bgi343/.claude/projects/c--Users-bgi343-Desktop-automation-blu2green/memory/**)"
+    ]
+  }
+}
